@@ -57,8 +57,8 @@ input[type="date"], input[type="text"], input[type="password"], input[type="numb
 
 input[type="number"]::-webkit-outer-spin-button,
 input[type="number"]::-webkit-inner-spin-button {
-    -webkit-appearance: none;
-    margin: 0;
+  -webkit-appearance: none;
+  margin: 0;
 }
 
 .main{
@@ -139,16 +139,28 @@ input[type="number"]::-webkit-inner-spin-button {
   }
 }
 
+.btn:disabled{
+  background-color: var(--sec-color);
+  color: var(--pr-color);
+  border: none; 
+  padding: .7rem 1.7rem;
+  border-radius: 10rem; 
+  font-weight: 400;
+  font-size: 14px;
+  cursor: not-allowed;
+  filter: opacity(0.4);
+}
+
 .btn{
   background-color: var(--sec-color);
   color: var(--pr-color);
   border: none; 
   padding: .7rem 1.7rem;
   border-radius: 10rem; 
-  filter: opacity(0.4);
   font-weight: 400;
   font-size: 14px;
-  cursor: not-allowed;
+  cursor: pointer;
+  filter: opacity(1)
 }
 
 select{
@@ -172,8 +184,18 @@ span{
   border-radius: 50px;
   box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.15);
   overflow: hidden;
-  div{
-    color: var(--pr-color);
-    padding: 1rem;
-  }
+}
+
+.item{
+  color: var(--pr-color);
+  padding: 1rem;
+}
+
+.main.dormant{
+  display: none;
+}
+
+.selected-item{
+  background-color: var(--pr-color);
+  color: var(--sec-color);
 }

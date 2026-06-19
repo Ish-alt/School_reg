@@ -16,6 +16,7 @@ body{
   background-color: var(--pr-color);
   margin: 0;
   font-family: 'Mozilla Headline', sans-serif;
+  accent-color: var(--sec-color);
 }
 
 header{

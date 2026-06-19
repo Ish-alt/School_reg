@@ -23,22 +23,19 @@
     </div>
   </header>
   <div class="side-bar">
-    <div style="background-color: var(--pr-color); color: var(--sec-color); padding: 1rem;">
+    <div class="item selected-item">
       Profile
     </div>
-    <div>
+    <div class="item">
       Address
     </div>
-    <div>
+    <div class="item">
       Emergency Contact
     </div>
-    <div>
-      Additional Information
-    </div>
   </div>
+
 <!--profile-->
-<!--
-  <div class="main">
+  <div class="main js-profile">
     <div class="middle">
       <div class="header-1">
         <h1>
@@ -58,19 +55,19 @@
           <p >
           First Name
           </p>
-          <input class="first-name" type="text" placeholder="YOUR NAME">
+          <input class="first-name" type="text" placeholder="YOUR NAME" required>
         </div>
         <div  class="wrapper">
           <p>
           Middle Name
           </p>
-          <input class="middle-name" type="text" placeholder="FATHER NAME">
+          <input class="middle-name" type="text" placeholder="FATHER NAME" required>
         </div>
         <div  class="wrapper">
           <p>
           Last Name
           </p>
-          <input class="last-name" type="text" placeholder="GRAND FATHER NAME">
+          <input class="last-name" type="text" placeholder="GRAND FATHER NAME" required>
         </div>
       </div>
 
@@ -80,13 +77,13 @@
           <p >
           ID No.
           </p>
-          <input class="id-no" type="text" placeholder="Ex.RCS/447/25">
+          <input class="id-no" type="text" placeholder="Ex.RCS/447/25" required>
         </div>
         <div  class="wrapper">
           <p>
           Grade
           </p>
-          <select class="grade" >
+          <select class="grade" required>
             <option value="" selected disabled>
               Select Grade
             </option>
@@ -106,11 +103,26 @@
         </div>
         <div  class="wrapper">
           <p >
-          Email <span>(optional)</span>
+            Section
           </p>
-          <input class="id-no" type="text" placeholder="Ex. qewradsf@gmail.com">
-        </div>
-                
+          <select class="section" required>
+            <option value="" selected disabled>
+              Select Section
+            </option>
+            <option value="A">
+              A
+            </option>
+            <option value="B">
+              B
+            </option>
+            <option value="C">
+              C
+            </option>
+            <option value="D">
+              D
+            </option>
+          </select>
+        </div>                
       </div>
 
       <div class="bd">
@@ -118,13 +130,13 @@
           <p >
           Date of Birth
           </p>
-          <input class="day" type="date" min="1900-01-01" max="2023-12-31">
+          <input class="day" type="date" min="2000-01-01" max="2010-12-31" required>
         </div>
         <div  class="wrapper">
           <p >
           Gender
           </p>
-          <select class="gender" type="text">
+          <select class="gender" type="text" required>
             <option value="" selected disabled>
               Select Gender
             </option>
@@ -149,10 +161,10 @@
           <p >
           Create Password
           </p>
-          <input class="new-password" type="password" placeholder="NEW PASSWORD">
+          <input class="new-password" type="password" placeholder="NEW PASSWORD" required>
         </div>
         <div  class="wrapper">
-          <input class="confirm-password" type="password" placeholder="CONFIRM PASSWORD">
+          <input class="confirm-password" type="password" placeholder="CONFIRM PASSWORD" required>
         </div>
         <div  class="wrapper">
           <input class="hint-password" type="text" placeholder="HINT">
@@ -174,16 +186,15 @@
       </div>
 
       <div class="sign-log-in">
-        <button class="btn">
+        <button class="btn" disabled>
           Next
         </button>
       </div>
     </div>
   </div>
--->  
+ 
 <!--Address-->
-<!--
-  <div class="main">
+  <div class="main js-address dormant">
     <div class="middle">
       <div class="header-1">
         <h1>
@@ -260,16 +271,16 @@
         </div>
       </div>
       <div class="sign-log-in">
-        <button class="btn">
+        <button class="btn" disabled>
           Next
         </button>
       </div>   
       </div>
     </div>
-  </div>
--->  
+  </div> 
+
 <!--Emergency Contact-->
-  <div class="main">
+  <div class="main js-emergency dormant">
     <div class="middle">
       <div class="header-1">
         <h1>
@@ -334,12 +345,12 @@
 
       <div>
         <span>
-          Add Alternative Contact
+          Alternative Contact
         </span>
       </div>
 
       <div class="names">
-        <div  class="wrapper" id="required">
+        <div  class="wrapper"> 
           <p >
             First Name
           </p>
@@ -392,18 +403,49 @@
           <input class="id-no" type="number">
         </div>
       </div>
-      
-
       <div class="sign-log-in">
-        <button class="btn">
+        <button class="btn" disabled>
           Next
         </button>
       </div>   
-      </div>
     </div>
   </div>
-<a href="reg-choose.html" class="back">
-  Back
-</a>
+  <a href="reg-choose.html" class="back">
+    Back
+  </a>
+
+  <script>
+    const profPannel = document.querySelector(".js-profile");
+    const addressPannel = document.querySelector(".js-address");
+    const emeContPannel = document.querySelector(".js-emergency");
+    const sideBar = document.querySelector(".side-bar div");
+
+    const profBtn = document.querySelector(".js-profile .btn");
+    const addBtn = document.querySelector(".js-address .btn");
+    const emerBtn = document.querySelector(".js-emergency .btn");
+
+    const profileInput = profPannel.querySelectorAll("input[required], select[required]");
+    const addressInput = addressPannel.querySelectorAll("input[required], select[required]");
+    const emeContInput = emeContPannel.querySelectorAll("input");
+
+    function checkProf(){
+      let filled = true;
+
+      profileInput.forEach(function(input){
+        if(input.value === ''){
+          filled = false;
+        }
+      });
+
+      profBtn.disabled = !filled;
+    }
+
+    profileInput.forEach(function(input){
+      input.addEventListener("input", checkProf);
+      input.addEventListener("change", checkProf);
+    })
+
+
+  </script>
 </body>
 </html>
