@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student_Registration</title>
+
+  <link rel="stylesheet" href="styles/general.css">
+  <link rel="stylesheet" href="styles/reg-stu-tech.css">
+
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mozilla+Headline:wght@200..700&display=swap" rel="stylesheet">
+
+
+
+</head>
+<body>
+  <img src="Asset/Pictures/day-picture-id1163588010.jpg" style="object-fit: cover; width: 100%; height: 100%; position: fixed; top: 0; left: 0; z-index: -1; opacity: 0.5; filter: blur(50px);">
+  <header>
+    <div>
+      <a href="home.html" class="logo">SchoolLogo</a>
+    </div>
+  </header>
+  <div class="side-bar">
+    <div style="background-color: var(--pr-color); color: var(--sec-color); padding: 1rem;">
+      Profile
+    </div>
+    <div>
+      Address
+    </div>
+    <div>
+      Emergency Contact
+    </div>
+    <div>
+      Additional Information
+    </div>
+  </div>
+<!--profile-->
+<!--
+  <div class="main">
+    <div class="middle">
+      <div class="header-1">
+        <h1>
+          CREATE YOUR PROFILE
+        </h1>
+      </div> 
+      <div class="picture">
+        <label class="profile-picture"> 
+          <img src="Asset/Icons/photo.svg">
+          <input type="file" accept="image/*"> 
+          <P>Add Profile Picture</P>   
+        </label>
+      </div>
+
+      <div class="names">
+        <div  class="wrapper">
+          <p >
+          First Name
+          </p>
+          <input class="first-name" type="text" placeholder="YOUR NAME">
+        </div>
+        <div  class="wrapper">
+          <p>
+          Middle Name
+          </p>
+          <input class="middle-name" type="text" placeholder="FATHER NAME">
+        </div>
+        <div  class="wrapper">
+          <p>
+          Last Name
+          </p>
+          <input class="last-name" type="text" placeholder="GRAND FATHER NAME">
+        </div>
+      </div>
+
+      <div class="school-info">
+        
+        <div  class="wrapper">
+          <p >
+          ID No.
+          </p>
+          <input class="id-no" type="text" placeholder="Ex.RCS/447/25">
+        </div>
+        <div  class="wrapper">
+          <p>
+          Grade
+          </p>
+          <select class="grade" >
+            <option value="" selected disabled>
+              Select Grade
+            </option>
+            <option value="9">
+              9
+            </option>
+            <option value="10">
+              10
+            </option>
+            <option value="11">
+              11
+            </option>
+            <option value="12">
+              12
+            </option>
+          </select>
+        </div>
+        <div  class="wrapper">
+          <p >
+          Email <span>(optional)</span>
+          </p>
+          <input class="id-no" type="text" placeholder="Ex. qewradsf@gmail.com">
+        </div>
+                
+      </div>
+
+      <div class="bd">
+        <div  class="wrapper">
+          <p >
+          Date of Birth
+          </p>
+          <input class="day" type="date" min="1900-01-01" max="2023-12-31">
+        </div>
+        <div  class="wrapper">
+          <p >
+          Gender
+          </p>
+          <select class="gender" type="text">
+            <option value="" selected disabled>
+              Select Gender
+            </option>
+            <option value="1">
+              Male
+            </option>
+            <option value="2">
+              Female
+            </option>
+          </select>
+        </div>
+        <div  class="wrapper">
+          <p>
+          Nationality
+          </p>
+          <input class="nationality" type="text" placeholder="Ex.ETHIOPIA">
+        </div>       
+      </div>
+      <div class="password">
+
+        <div  class="wrapper">
+          <p >
+          Create Password
+          </p>
+          <input class="new-password" type="password" placeholder="NEW PASSWORD">
+        </div>
+        <div  class="wrapper">
+          <input class="confirm-password" type="password" placeholder="CONFIRM PASSWORD">
+        </div>
+        <div  class="wrapper">
+          <input class="hint-password" type="text" placeholder="HINT">
+        </div>    
+      </div>
+    </div>
+
+    <div class="foot">
+
+      <div class="department">
+        <div>
+          <input type="radio" name="department" value="Natural Science"> 
+          <label for="Natural Science" style="font-size: 12px;">Natural Science</label>
+        </div>
+        <div>
+          <input type="radio" name="department" value="Social Science"> 
+          <label for="Social Science" style="font-size: 12px;">Social Science</label>
+        </div>
+      </div>
+
+      <div class="sign-log-in">
+        <button class="btn">
+          Next
+        </button>
+      </div>
+    </div>
+  </div>
+-->  
+<!--Address-->
+<!--
+  <div class="main">
+    <div class="middle">
+      <div class="header-1">
+        <h1>
+          ADDRESS
+        </h1>
+      </div> 
+
+      <div class="names">
+        <div  class="wrapper" id="required">
+          <p >
+            City
+          </p>
+          <select class="first-name" >
+            <option value="">
+              Addis Ababa
+            </option>
+            <option value="1">
+              Sebeta
+            </option>
+            <option value="2">
+              Shaggar City
+            </option>
+            <option value="3">
+              Burayu
+            </option>
+          </select>
+        </div>
+        <div  class="wrapper">
+          <p>
+            Subcity
+          </p>
+          <input class="middle-name" type="text">
+        </div>
+      </div>
+
+      <div class="school-info">
+        <div  class="wrapper">
+          <p>
+            Wereda
+          </p>
+          <input class="middle-name" type="text">
+        </div>
+        <div  class="wrapper">
+          <p >
+            Kebele
+          </p>
+          <input class="id-no" type="text">
+        </div>
+      </div>
+      <div class="bd">
+        <div  class="wrapper">
+          <p >
+            House Number <span>(optional)</span>
+          </p>
+          <input class="id-no" type="text">
+        </div>
+        <div  class="wrapper">
+          <p>
+            Email <span>(optional)</span>
+          </p>
+          <input class="id-no" type="text" placeholder="Ex. qewradsf@gmail.com">
+        </div>       
+      </div>
+      <div class="password">
+
+        <div  class="wrapper">
+          <p >
+            Phone Number
+          </p>
+          <input class="new-password" type="number">
+        </div>
+        <div  class="wrapper">
+          
+        </div>
+      </div>
+      <div class="sign-log-in">
+        <button class="btn">
+          Next
+        </button>
+      </div>   
+      </div>
+    </div>
+  </div>
+-->  
+<!--Emergency Contact-->
+  <div class="main">
+    <div class="middle">
+      <div class="header-1">
+        <h1>
+          EMERGENCY CONTACT
+        </h1>
+      </div> 
+
+      <div class="names">
+        <div  class="wrapper" id="required">
+          <p >
+            First Name
+          </p>
+          <input class="first-name" type="text">
+        </div>
+        <div  class="wrapper">
+          <p>
+            Last Name
+          </p>
+          <input class="middle-name" type="text">
+        </div>
+      </div>
+
+      <div class="school-info">
+        <div  class="wrapper">
+          <p>
+            Relation
+          </p>
+          <select>
+            <option value="" selected disabled>
+              Select Relation
+            </option>
+            <option value="1">
+              Father
+            </option>
+            <option value="2">
+              Mother
+            </option>
+            <option value="3">
+              Sibling
+            </option>
+            <option value="4">
+              Uncle
+            </option>
+            <option value="5">
+              Aunt
+            </option>
+            <option value="6">
+              Grand Parent
+            </option>
+            <option value="7">
+              Guardian
+            </option>
+          </select>
+        </div>
+        <div  class="wrapper">
+          <p >
+            Phone Number
+          </p>
+          <input class="id-no" type="number">
+        </div>
+      </div>
+
+      <div>
+        <span>
+          Add Alternative Contact
+        </span>
+      </div>
+
+      <div class="names">
+        <div  class="wrapper" id="required">
+          <p >
+            First Name
+          </p>
+          <input class="first-name" type="text">
+        </div>
+        <div  class="wrapper">
+          <p>
+            Last Name
+          </p>
+          <input class="middle-name" type="text">
+        </div>
+      </div>
+
+      <div class="school-info">
+        <div  class="wrapper">
+          <p>
+            Relation
+          </p>
+          <select>
+            <option value="" selected disabled>
+              Select Relation
+            </option>
+            <option value="1">
+              Father
+            </option>
+            <option value="2">
+              Mother
+            </option>
+            <option value="3">
+              Sibling
+            </option>
+            <option value="4">
+              Uncle
+            </option>
+            <option value="5">
+              Aunt
+            </option>
+            <option value="6">
+              Grand Parent
+            </option>
+            <option value="7">
+              Guardian
+            </option>
+          </select>
+        </div>
+        <div  class="wrapper">
+          <p >
+            Phone Number
+          </p>
+          <input class="id-no" type="number">
+        </div>
+      </div>
+      
+
+      <div class="sign-log-in">
+        <button class="btn">
+          Next
+        </button>
+      </div>   
+      </div>
+    </div>
+  </div>
+<a href="reg-choose.html" class="back">
+  Back
+</a>
+</body>
+</html>

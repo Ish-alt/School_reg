@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home</title>
+
+  <link rel="stylesheet" href="styles/general.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mozilla+Headline:wght@200..700&display=swap" rel="stylesheet">
+
+  <style>
+    
+    .logo{
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: var(--pr-color);
+      width: 10%;
+    }
+
+    .reg {
+      display: flex;
+      justify-content: space-around;
+      width: 15%;
+      align-items: center;
+    }
+
+    .reg-link{
+      background-color: var(--tri-color);
+      padding: .7rem 2rem;
+      border-radius: 50px;
+      color: var(--sec-color);
+    }
+
+    .reg-log{
+      color: var(--sec-color);
+    }
+    
+    .hero img{
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero-texts{
+      position:absolute;
+      inset: 25% 60% 25% 5%;
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .hero-texts h1{
+      font-size: 4rem;
+      font-weight: bold;
+      color: var(--pr-color);
+
+    }
+
+    .hero-texts p{
+      font-size: 1rem;
+      color: var(--pr-color);
+      font-weight: 200;
+      line-height: 1.5;
+      text-align: justify;
+    }
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <a href="home.html">School Logo</a>
+    </div>
+    <nav>
+        <a href="about.html">About</a>
+        <a href="Achievements.html">Achievements</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <div class="reg">
+      <a href="login.html" class="reg-log">Login</a>
+      <a href="reg-choose.html" class="reg-link">Register</a>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <img style="position: fixed; z-index: -1; " src="Asset/Pictures/school girl.webp" alt="Hero Image">
+      <div class="hero-texts">
+        <h1>Igniting Minds Today, Shaping Leaders for Tomorrow.</h1>
+        <p>Every lesson learned today becomes the foundation for future success. By nurturing curiosity, building strong values, and encouraging innovation, education empowers students to grow into confident individuals who will lead and create positive change in the world.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
