@@ -44,7 +44,7 @@
       object-fit: cover;
     }
 
-    .hero-texts{
+    .hero-body{
       position:absolute;
       inset: 25% 60% 25% 5%;
       padding: 1rem;
@@ -53,19 +53,29 @@
       gap: 1rem;
     }
 
-    .hero-texts h1{
+    .hero-body h1{
       font-size: 4rem;
       font-weight: bold;
       color: var(--pr-color);
 
     }
 
-    .hero-texts p{
+    .hero-body p{
       font-size: 1rem;
       color: var(--pr-color);
       font-weight: 200;
       line-height: 1.5;
       text-align: justify;
+    }
+
+    .hero-body a{
+      text-align: center;
+      color: var(--sec-color);
+      width: 20%;
+      padding: .7rem;
+      border: none;
+      border-radius: 10rem;
+      background-color: var(--tri-color);
     }
 
   </style>
@@ -81,17 +91,19 @@
         <a href="contact.html">Contact</a>
     </nav>
     <div class="reg">
-      <a href="login.html" class="reg-log">Login</a>
-      <a href="reg-choose.html" class="reg-link">Register</a>
+      <a href="login.html" class="reg-log">Log in</a>
+      <a href="reg-choose.html" class="reg-link">Sign up</a>
     </div>
   </header>
   <main>
     <section class="hero">
       <img style="position: fixed; z-index: -1; " src="Asset/Pictures/school girl.webp" alt="Hero Image">
-      <div class="hero-texts">
+      <div class="hero-body">
         <h1>Igniting Minds Today, Shaping Leaders for Tomorrow.</h1>
         <p>Every lesson learned today becomes the foundation for future success. By nurturing curiosity, building strong values, and encouraging innovation, education empowers students to grow into confident individuals who will lead and create positive change in the world.</p>
+        <a href="apply.html">Apply Now</a>
       </div>
+      
     </section>
   </main>
 </body>

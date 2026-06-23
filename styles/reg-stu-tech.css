@@ -5,7 +5,7 @@ body{
 p{
   margin-top: 1%;
   margin-bottom: 2%;
-  font-size: 13px;
+  font-size: 15px;
 }
 
 h1{
@@ -164,8 +164,11 @@ input[type="number"]::-webkit-inner-spin-button {
 }
 
 select{
-  width: 93% 
+  appearance: base-select;
+  width: 93%;
+  background-color: var(--pr-color);
 }
+
 
 span{
   color: var(--tri-color)
